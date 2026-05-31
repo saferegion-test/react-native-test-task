@@ -7,7 +7,7 @@
 
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
-
+import { NavigationContainer } from '@react-navigation/native';
 import {TestScreen} from "./pages/test-screen/test-screen";
 
 function App() {
@@ -15,10 +15,12 @@ function App() {
 
   return (
     <SafeAreaProvider>
+    <NavigationContainer>
     <View style={styles.container}>
       <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       <TestScreen />
     </View>
+    </NavigationContainer>
     </SafeAreaProvider>
   );
 }
